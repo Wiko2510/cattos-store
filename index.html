@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d1c">
+  <title>Cattos Store — Oficjalny sklep</title>
+  <style>
+    :root{--bg:#0b0912;--panel:#171326;--panel2:#211a35;--purple:#a879ff;--gold:#ffd36e;--text:#f7f3ff;--muted:#b9b1ca}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:radial-gradient(ellipse at 50% -15%,#39215f 0,transparent 48%),var(--bg);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,92%);margin:auto}
+    header{padding:22px 0;border-bottom:1px solid #ffffff16;background:#0b0912a8;backdrop-filter:blur(12px);position:sticky;top:0;z-index:5}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:950;letter-spacing:2px;font-size:1.2rem}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:22px;color:var(--muted);font-size:.95rem}
+    .hero{text-align:center;padding:88px 0 62px}
+    .badge{display:inline-block;padding:8px 14px;border:1px solid #a879ff66;border-radius:99px;color:#d9c6ff;background:#a879ff12;font-size:.82rem}
+    h1{font-size:clamp(2.7rem,8vw,5.4rem);line-height:1.02;margin:22px 0 14px;letter-spacing:-3px}
+    h1 span{background:linear-gradient(90deg,var(--purple),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{max-width:620px;margin:0 auto;color:var(--muted);font-size:1.08rem;line-height:1.7}
+    .btn{display:inline-block;margin-top:27px;padding:13px 22px;border-radius:12px;background:linear-gradient(100deg,#8e5bea,#bd8cff);color:white;font-weight:800;box-shadow:0 10px 35px #8e5bea40}
+    section{padding:42px 0 70px}
+    .section-title{text-align:center;font-size:2rem;margin:0 0 10px}
+    .section-sub{text-align:center;color:var(--muted);margin:0 0 32px}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid #ffffff16;border-radius:18px;padding:24px;min-height:250px;display:flex;flex-direction:column;transition:.2s}
+    .card:hover{transform:translateY(-5px);border-color:#a879ff88}
+    .rank{font-size:1.35rem;font-weight:900;margin:0 0 8px}
+    .rank.vip{color:#ffe16d}.rank.svip{color:#ffad55}.rank.mvip{color:#c79bff}.rank.miner{color:#6be39a}
+    .price{font-size:1.6rem;font-weight:900;margin:12px 0 8px}
+    .card p{color:var(--muted);line-height:1.55;margin:0 0 20px}
+    .soon{margin-top:auto;color:#d8c6ff;background:#a879ff18;border:1px solid #a879ff40;border-radius:10px;padding:10px;text-align:center;font-weight:700;font-size:.9rem}
+    .notice{max-width:760px;margin:0 auto;background:#171326;border:1px solid #ffffff18;border-radius:16px;padding:20px;color:var(--muted);line-height:1.65;text-align:center}
+    footer{border-top:1px solid #ffffff16;padding:25px 0;color:var(--muted);text-align:center;font-size:.9rem}
+    @media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:520px){.navlinks{gap:12px;font-size:.85rem}.cards{grid-template-columns:1fr}.hero{padding:65px 0 45px}h1{letter-spacing:-1.5px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="#">CATTOS<span> STORE</span></a>
+        <div class="navlinks"><a href="#rangi">Rangi</a><a href="#info">Informacje</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <span class="badge">OFICJALNY SKLEP SERWERA MINECRAFT</span>
+      <h1>Witaj w <span>Cattos Store</span></h1>
+      <p>Wybierz rangę i przygotuj się na jeszcze więcej możliwości na serwerze Cattos. Sklep jest w trakcie przygotowania.</p>
+      <a class="btn" href="#rangi">ZOBACZ RANGI ↓</a>
+    </section>
+
+    <section id="rangi" class="wrap">
+      <h2 class="section-title">Wybierz swoją rangę</h2>
+      <p class="section-sub">Poznaj dostępne rangi premium.</p>
+      <div class="cards">
+        <article class="card"><h3 class="rank vip">VIP</h3><p>Podstawowe przywileje premium na serwerze.</p><div class="price">Wkrótce</div><div class="soon">Sprzedaż w przygotowaniu</div></article>
+        <article class="card"><h3 class="rank svip">SVIP</h3><p>Więcej udogodnień i dodatkowych możliwości.</p><div class="price">Wkrótce</div><div class="soon">Sprzedaż w przygotowaniu</div></article>
+        <article class="card"><h3 class="rank mvip">MVIP</h3><p>Rozszerzone przywileje dla najbardziej aktywnych.</p><div class="price">Wkrótce</div><div class="soon">Sprzedaż w przygotowaniu</div></article>
+        <article class="card"><h3 class="rank miner">GÓRNICZY</h3><p>Bonusy związane z kopaniem i trybem Prison.</p><div class="price">Wkrótce</div><div class="soon">Sprzedaż w przygotowaniu</div></article>
+      </div>
+    </section>
+
+    <section id="info" class="wrap">
+      <h2 class="section-title">Ważne informacje</h2>
+      <p class="section-sub">Przed zakupem sprawdź, czy wpisujesz poprawny nick Minecraft.</p>
+      <div class="notice">Płatności i automatyczne nadawanie rang nie są jeszcze uruchomione. Nie wysyłaj pieniędzy poza oficjalnym, uruchomionym systemem sklepu. Szczegóły zakupów i regulamin dodamy przed startem sprzedaży.</div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© 2026 Cattos Store · Sklep serwera Minecraft Cattos</div></footer>
+</body>
+</html>
